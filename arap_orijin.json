@@ -1,0 +1,237 @@
+{
+  "KAIZBERT": {
+    "tip": "Saf Sürat",
+    "hiz": 95,
+    "dayaniklilik": 45
+  },
+  "BABA MEVLÜT": {
+    "tip": "Sürat/Orta",
+    "hiz": 85,
+    "dayaniklilik": 65
+  },
+  "UÇANBEY": {
+    "tip": "Sürat",
+    "hiz": 88,
+    "dayaniklilik": 60
+  },
+  "SERHANTAY": {
+    "tip": "Sürat",
+    "hiz": 85,
+    "dayaniklilik": 55
+  },
+  "AYABAKAN": {
+    "tip": "Dayanıklılık",
+    "hiz": 65,
+    "dayaniklilik": 92
+  },
+  "GELİBOLU": {
+    "tip": "Klasik/Dayanıklılık",
+    "hiz": 70,
+    "dayaniklilik": 90
+  },
+  "TAMERİNOĞLU": {
+    "tip": "Dayanıklılık",
+    "hiz": 60,
+    "dayaniklilik": 95
+  },
+  "TURBO": {
+    "tip": "Çok Yönlü/Klasik",
+    "hiz": 82,
+    "dayaniklilik": 88
+  },
+  "GÜNTAY": {
+    "tip": "Dayanıklılık",
+    "hiz": 65,
+    "dayaniklilik": 85
+  },
+  "ORÇUN": {
+    "tip": "Orta/Dayanıklılık",
+    "hiz": 72,
+    "dayaniklilik": 80
+  },
+  "FATİH AĞA": {
+    "tip": "Sürat/Orta",
+    "hiz": 80,
+    "dayaniklilik": 70
+  },
+  "UÇANOĞLU": {
+    "tip": "Orta Mesafe",
+    "hiz": 75,
+    "dayaniklilik": 75
+  },
+  "TAYKUT": {
+    "tip": "Sürat/Orta",
+    "hiz": 82,
+    "dayaniklilik": 68
+  },
+  "ŞİMŞEĞİNOĞLU": {
+    "tip": "Orta/Dayanıklılık",
+    "hiz": 70,
+    "dayaniklilik": 82
+  },
+  "SAKARBAŞI": {
+    "tip": "Sürat",
+    "hiz": 84,
+    "dayaniklilik": 60
+  },
+  "DENİZİM": {
+    "tip": "Sürat/Orta",
+    "hiz": 80,
+    "dayaniklilik": 72
+  },
+  "ÖZHABER": {
+    "tip": "Klasik/Dayanıklılık",
+    "hiz": 75,
+    "dayaniklilik": 88
+  },
+  "GÜMBÜRGÜMBÜR": {
+    "tip": "Dayanıklılık",
+    "hiz": 68,
+    "dayaniklilik": 88
+  },
+  "YILMABAŞAR": {
+    "tip": "Sürat/Orta",
+    "hiz": 83,
+    "dayaniklilik": 70
+  },
+  "AKARÇAY": {
+    "tip": "Orta/Dayanıklılık",
+    "hiz": 74,
+    "dayaniklilik": 82
+  },
+  "ORHUNKAAN": {
+    "tip": "Sürat/Orta",
+    "hiz": 80,
+    "dayaniklilik": 68
+  },
+  "DEHA": {
+    "tip": "Orta/Dayanıklılık",
+    "hiz": 72,
+    "dayaniklilik": 80
+  },
+  "BAY UÇAN": {
+    "tip": "Sürat",
+    "hiz": 86,
+    "dayaniklilik": 58
+  },
+  "YUNUS GİBİ": {
+    "tip": "Orta Mesafe",
+    "hiz": 74,
+    "dayaniklilik": 74
+  },
+  "SAADIN GÜCÜ": {
+    "tip": "Klasik/Dayanıklılık",
+    "hiz": 76,
+    "dayaniklilik": 88
+  },
+  "TÜMÖZ BEY": {
+    "tip": "Dayanıklılık",
+    "hiz": 66,
+    "dayaniklilik": 90
+  },
+  "ÖZGÜNHAN": {
+    "tip": "Klasik/Dayanıklılık",
+    "hiz": 78,
+    "dayaniklilik": 92
+  },
+  "SEMEND": {
+    "tip": "Orta/Dayanıklılık",
+    "hiz": 74,
+    "dayaniklilik": 82
+  },
+  "BAŞ HÜKÜMDAR": {
+    "tip": "Sürat/Orta",
+    "hiz": 81,
+    "dayaniklilik": 68
+  },
+  "SERDÜMEN": {
+    "tip": "Sürat/Orta",
+    "hiz": 82,
+    "dayaniklilik": 70
+  },
+  "BİTİRİMKARINCA": {
+    "tip": "Dayanıklılık",
+    "hiz": 68,
+    "dayaniklilik": 86
+  },
+  "ÖZDURAN": {
+    "tip": "Dayanıklılık",
+    "hiz": 64,
+    "dayaniklilik": 90
+  },
+  "ANKA": {
+    "tip": "Orta/Dayanıklılık",
+    "hiz": 72,
+    "dayaniklilik": 82
+  },
+  "SONALP": {
+    "tip": "Sürat/Orta",
+    "hiz": 79,
+    "dayaniklilik": 71
+  },
+  "GÜRSU": {
+    "tip": "Orta Mesafe",
+    "hiz": 74,
+    "dayaniklilik": 76
+  },
+  "DİLİRAN": {
+    "tip": "Sürat/Orta",
+    "hiz": 80,
+    "dayaniklilik": 68
+  },
+  "KARAÜZÜM": {
+    "tip": "Dayanıklılık",
+    "hiz": 65,
+    "dayaniklilik": 92
+  },
+  "HABERKAN": {
+    "tip": "Sürat/Orta",
+    "hiz": 83,
+    "dayaniklilik": 66
+  },
+  "KAYAYÜREKLİ": {
+    "tip": "Klasik/Dayanıklılık",
+    "hiz": 75,
+    "dayaniklilik": 86
+  },
+  "DEMİRSOY": {
+    "tip": "Orta/Dayanıklılık",
+    "hiz": 73,
+    "dayaniklilik": 80
+  },
+  "ATMACA BEYİ": {
+    "tip": "Sürat/Orta",
+    "hiz": 81,
+    "dayaniklilik": 68
+  },
+  "YAKUPBEY": {
+    "tip": "Sürat/Orta",
+    "hiz": 82,
+    "dayaniklilik": 66
+  },
+  "FİRİKYA": {
+    "tip": "Orta Mesafe",
+    "hiz": 75,
+    "dayaniklilik": 74
+  },
+  "MADRABAZ": {
+    "tip": "Sürat",
+    "hiz": 84,
+    "dayaniklilik": 60
+  },
+  "BESLENEY": {
+    "tip": "Orta/Dayanıklılık",
+    "hiz": 74,
+    "dayaniklilik": 80
+  },
+  "KURTÇABEY": {
+    "tip": "Dayanıklılık",
+    "hiz": 66,
+    "dayaniklilik": 88
+  },
+  "ARASLI": {
+    "tip": "Klasik/Dayanıklılık",
+    "hiz": 76,
+    "dayaniklilik": 88
+  }
+}
